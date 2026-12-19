@@ -1,5 +1,7 @@
 # Quizz Web Page
 
+[![Hub](https://img.shields.io/badge/listed%20on-Hub-5b6cff)](https://hub.tdouillard.fr/)
+
 A modular quiz web application built with Vite that renders interactive quizzes from JSON data with support for multiple question types.
 
 ![Quiz Screenshot](docs/screenshot.png)
