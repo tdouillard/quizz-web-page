@@ -1,10 +1,13 @@
 # Quizz Web Page
 
 [![Hub](https://img.shields.io/badge/listed%20on-Hub-5b6cff)](https://tdouillard.github.io/hub/)
-[![codecov](https://codecov.io/gh/tdouillard/quizz-web-page/graph/badge.svg)](https://codecov.io/gh/tdouillard/quizz-web-page)
+[![tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftdouillard%2Fquizz-web-page%2Fbadges%2Ftests.json)](https://github.com/tdouillard/quizz-web-page/actions/workflows/ci.yml)
+[![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftdouillard%2Fquizz-web-page%2Fbadges%2Fcoverage.json)](https://github.com/tdouillard/quizz-web-page/actions/workflows/ci.yml)
 [![CI](https://github.com/tdouillard/quizz-web-page/actions/workflows/ci.yml/badge.svg)](https://github.com/tdouillard/quizz-web-page/actions/workflows/ci.yml)
 
 <!-- hub: kind=game icon=quiz en="Quiz rendered as a web page" fr="Quiz affiché comme page web" de="Quiz als Webseite" -->
+
+**Live:** https://tdouillard.github.io/quizz-web-page/
 
 A modular quiz web app built with Vite. It renders interactive quizzes from JSON data and supports several question types, for anyone who wants to build or extend a browser quiz.
 
@@ -45,11 +48,14 @@ npm run build     # production build in dist/
 npm run preview   # serve the production build
 ```
 
+Pushes to `dev` build `dist/` and deploy it with GitHub Pages (Actions).
+
 ### Test
 
 ```sh
 npm run test:run  # unit tests, single run
 npm run coverage  # unit tests with coverage (coverage/lcov.info)
+npm run test:ci   # what CI runs: coverage plus junit.xml for the Hub test badges
 npm test          # unit tests in watch mode
 npm run lint      # ESLint
 ```

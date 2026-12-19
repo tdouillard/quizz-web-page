@@ -12,9 +12,10 @@
 - `src/QuizzCore.js` (data, navigation), `src/QuizzRender.js` (rendering), `src/QuizzProgress.js` (answers, completion), `src/main.js` (entry, global handlers used by `onclick` attributes in `index.html`).
 - Question types live in `src/renderers/`, extend `BaseQuestionRenderer` and are auto-discovered by `src/renderers/registry.js`; a type is only registered if it is listed in `RENDER_TYPES` (`src/utils.js`). `EXTENDING.md` still describes manual registration in `QuizzRender.js`.
 - Tests: `src/**/*.test.js` (currently `src/__tests__/`).
-- CI: `.github/workflows/ci.yml` runs coverage and uploads it to Codecov; `deploy-gh-pages.yml` deploys `dist/` from `main`.
+- CI: `.github/workflows/ci.yml` runs `npm run test:ci` (junit + coverage) and publishes the Hub test badges; `deploy-gh-pages.yml` builds `dist/` and deploys it with GitHub Pages (Actions) on pushes to `dev`.
 
 ## Conventions
+- Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
 - No new dependency without a reason in the PR.
 - New question types come with unit tests.
