@@ -13,6 +13,7 @@ pnpm-debug.log*
 .env.test.local
 .env.production.local
 coverage/
+junit.xml
 .nyc_output/
 .cache/
 temp/
