@@ -10,8 +10,9 @@ Thanks for helping improve Quizz Web Page.
    - `npm run test:run` passes;
    - `npm run coverage` does not show a coverage drop;
    - `npm run lint` reports no new errors.
-4. Commit with [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `docs:`, `test:`, `chore:`, `ci:`.
-5. Open a PR against `dev` with a short description. For UI changes, add a screenshot and refresh the files in `screenshots/`.
+4. Every change users can notice adds a version in `CHANGELOG.md` (feature = minor, fix = patch; docs, CI and internal changes need none), set in `package.json` and `package-lock.json`, in the same PR. CI checks it.
+5. Commit with [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `docs:`, `test:`, `chore:`, `ci:`.
+6. Open a PR against `dev` with a short description. For UI changes, add a screenshot and refresh the files in `screenshots/`.
 
 ## Adding a question type
 

@@ -3,6 +3,7 @@ import { QuizzRender } from "./QuizzRender.js";
 import { QuizzResultRenderer } from "./renderers/QuizzResultRenderer.js";
 import { QuizzProgress } from "./QuizzProgress.js";
 import { sampleQuizData } from "./sampleData.js";
+import { version } from "../package.json";
 
 // Global application state
 let quizzCore, quizzRender, quizzProgress, quizzResultRenderer;
@@ -11,6 +12,9 @@ let quizzCore, quizzRender, quizzProgress, quizzResultRenderer;
  * Initialize the quiz application
  */
 function initializeQuiz() {
+  const versionElement = document.getElementById("app-version");
+  if (versionElement) versionElement.textContent = version;
+
   try {
     // Create instances
     quizzCore = new QuizzCore();

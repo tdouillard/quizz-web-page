@@ -144,6 +144,11 @@ button:disabled {
   font-size: 13px;
 }
 
+.app-version {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
 .dropdown-container {
   display: flex;
   align-items: baseline;
