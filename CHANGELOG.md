@@ -7,6 +7,12 @@ in `package.json` and `package-lock.json`; the app shows it at the bottom of the
 The first version is 1.0.0, the first app commit (`255494c`): `package.json` has said 1.0.0 since then, and nothing was
 numbered before it. Earlier commits (the initial commit, the plan and the first README) were not app changes.
 
+## 1.5.0 - 2026-12-28
+
+### Minor Changes
+
+- The version opens a What's new panel with the changes of each version.
+
 ## 1.4.0 - 2026-12-27
 
 ### Minor Changes

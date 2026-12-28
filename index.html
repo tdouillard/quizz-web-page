@@ -22,6 +22,7 @@
     <meta name="twitter:description" content="Quiz rendered as a web page" />
     <meta name="twitter:image" content="https://tdouillard.github.io/quizz-web-page/assets/og-image.png" />
     <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/vendor/hub-kit/elements/changelog.css" />
     <script src="https://stats.tdouillard.fr/s.js" data-site="quiz" defer></script>
   </head>
   <body>
@@ -48,7 +49,7 @@
           </button>
         </div>
       </div>
-      <p class="small-muted app-version">Version <span id="app-version"></span></p>
+      <hub-changelog class="app-changelog" app-id="quizz-web-page"></hub-changelog>
     </div>
     <script type="module" src="/src/main.js"></script>
   </body>

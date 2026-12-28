@@ -4,6 +4,9 @@ import { QuizzResultRenderer } from "./renderers/QuizzResultRenderer.js";
 import { QuizzProgress } from "./QuizzProgress.js";
 import { sampleQuizData } from "./sampleData.js";
 import { version } from "../package.json";
+import { defineChangelogPanel, loadChangelog } from "./changelogPanel.js";
+
+defineChangelogPanel();
 
 // Global application state
 let quizzCore, quizzRender, quizzProgress, quizzResultRenderer;
@@ -12,8 +15,11 @@ let quizzCore, quizzRender, quizzProgress, quizzResultRenderer;
  * Initialize the quiz application
  */
 function initializeQuiz() {
-  const versionElement = document.getElementById("app-version");
-  if (versionElement) versionElement.textContent = version;
+  const changelog = document.querySelector("hub-changelog");
+  if (changelog) {
+    changelog.setAttribute("version", version);
+    changelog.load = loadChangelog;
+  }
 
   try {
     // Create instances

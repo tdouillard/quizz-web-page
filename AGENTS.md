@@ -10,6 +10,8 @@
 ## Stack and layout
 - Vanilla JavaScript (ES modules), Vite 7, Vitest 3 with jsdom, ESLint 9.
 - `src/QuizzCore.js` (data, navigation), `src/QuizzRender.js` (rendering), `src/QuizzProgress.js` (answers, completion), `src/main.js` (entry, global handlers used by `onclick` attributes in `index.html`).
+- `vendor/hub-kit/` holds copies of the Hub kit's changelog panel from `kit-v0.4.1` (`changelog.js`, `elements/changelog.js`, `elements/changelog.css`), copied byte for byte. Don't edit them by hand; take a new kit version by copying the files again.
+- `src/changelogPanel.js` registers `<hub-changelog>` (the version line at the bottom of the page) and loads `CHANGELOG.md` when its panel opens.
 - Question types live in `src/renderers/`, extend `BaseQuestionRenderer` and are auto-discovered by `src/renderers/registry.js`; a type is only registered if it is listed in `RENDER_TYPES` (`src/utils.js`). `EXTENDING.md` still describes manual registration in `QuizzRender.js`.
 - Tests: `src/**/*.test.js` (currently `src/__tests__/`).
 - CI: `.github/workflows/ci.yml` runs `npm run test:ci` (junit + coverage) and publishes the Hub test badges; `deploy-gh-pages.yml` builds `dist/` and deploys it with GitHub Pages (Actions) on pushes to `dev`.

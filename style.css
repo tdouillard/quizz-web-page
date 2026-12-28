@@ -1,8 +1,17 @@
 :root {
+  /* "What's new" panel (vendor/hub-kit/elements/changelog.css), in the page's colours */
+  --hcl-bg: #111827;
+  --hcl-text: #e6eef6;
+  --hcl-mute: #94a3b8;
+  --hcl-accent: #60a5fa;
+  --hcl-on-accent: #0f1724;
+  --hcl-line: rgba(148, 163, 184, 0.25);
+  --hcl-radius: 12px;
+  --hcl-font: Inter, Arial, sans-serif;
+
   --bg: #0f1724; /* deep slate */
   --panel: #111827; /* nearly black navy */
   --card: #0f1724; /* card background */
-  --muted: #94a3b8; /* muted text */
   --text: #e6eef6; /* light text */
   --accent: #60a5fa; /* blue accent */
   --accent-strong: #3b82f6;
@@ -139,14 +148,8 @@ button:disabled {
   cursor: not-allowed;
 }
 
-.small-muted {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.app-version {
+.app-changelog {
   margin: 20px 0 0;
-  text-align: center;
 }
 
 .dropdown-container {
